@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CET138 Full Stack Development ePortfolio demonstrating full stack development, HTML, CSS, Bootstrap and JavaScript.">
+  <title>HTML | Sudhan Chapagain Chhetri</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top site-nav"><div class="container"><a class="navbar-brand fw-bold" href="index.html">SC<span class="brand-dot">.</span></a><button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button><div class="collapse navbar-collapse" id="mainNav"><ul class="navbar-nav ms-auto gap-lg-2"><li class="nav-item"><a class="nav-link" href="index.html">Home</a></li><li class="nav-item"><a class="nav-link" href="fullstack.html">Full Stack</a></li><li class="nav-item"><a class="nav-link active" href="html.html" aria-current="page">HTML</a></li><li class="nav-item"><a class="nav-link" href="css.html">CSS</a></li><li class="nav-item"><a class="nav-link" href="bootstrap.html">Bootstrap</a></li><li class="nav-item"><a class="nav-link" href="javascript.html">JavaScript</a></li><li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li></ul></div></div></nav>
+<main><section class="content-section page-top section-tint" id="html">
+      <div class="container">
+        <div class="section-heading">
+          <h1>HTML</h1>
+          <p>Creating meaningful structure and content for web pages.</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-lg-7">
+            <h3>What HTML does</h3>
+            <p>HTML stands for <strong>HyperText Markup Language</strong>. It is the standard markup language used to describe the structure and meaning of content on a web page. HTML uses elements, usually written with an opening tag, content and a closing tag. For example, <code>&lt;h1&gt;My heading&lt;/h1&gt;</code> identifies the main heading.</p>
+            <p>HTML elements can represent headings, paragraphs, links, images, lists, tables, forms and many other types of content. Attributes provide extra information. For example, the <code>href</code> attribute sets the destination of a link, while <code>alt</code> provides alternative text for an image.</p>
+            <p>Semantic elements such as <code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>, <code>&lt;main&gt;</code>, <code>&lt;section&gt;</code> and <code>&lt;footer&gt;</code> describe the purpose of different page areas. Good semantic structure can improve accessibility, maintainability and search-engine understanding.</p>
+            <h3 class="mt-4">Important HTML practices</h3>
+            <ul class="check-list">
+              <li>Use a correct document structure, including a doctype, head and body.</li>
+              <li>Choose headings in a logical order instead of using them only for size.</li>
+              <li>Add descriptive alternative text to meaningful images.</li>
+              <li>Connect form labels to their inputs and use suitable input types.</li>
+              <li>Use semantic elements when they describe the content accurately.</li>
+            </ul>
+          </div>
+          <div class="col-lg-5">
+            <div class="code-card">
+              <div class="code-top"><span>HTML STRUCTURE</span><span class="code-dots">● ● ●</span></div>
+              <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+  &lt;head&gt;
+    &lt;title&gt;My page&lt;/title&gt;
+  &lt;/head&gt;
+  &lt;body&gt;
+    &lt;header&gt;
+      &lt;h1&gt;Welcome&lt;/h1&gt;
+    &lt;/header&gt;
+    &lt;main&gt;
+      &lt;p&gt;Hello, web!&lt;/p&gt;
+      &lt;a href="about.html"&gt;
+        About me
+      &lt;/a&gt;
+    &lt;/main&gt;
+  &lt;/body&gt;
+&lt;/html&gt;</code></pre>
+              <p class="code-caption">This example creates a page title, a main heading, a paragraph and a link.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+<section class="demo-main section-tint" id="demo"><div class="container"><h2>Semantic HTML profile</h2><p class="mb-4">This page demonstrates how HTML elements describe the meaning and structure of content.</p></div><div class="container"><article class="demo-profile"><header><div class="avatar" aria-hidden="true">SC</div><h2>Student profile</h2><p>A simple example of structured web content.</p></header><section aria-labelledby="about-heading"><h3 id="about-heading" class="h5">About this profile</h3><p>This profile uses semantic HTML elements to organise information into meaningful sections.</p></section><section aria-labelledby="skills-heading"><h3 id="skills-heading" class="h5">Topics being explored</h3><ul><li>HTML page structure</li><li>CSS presentation</li><li>Bootstrap components</li><li>JavaScript interaction</li></ul></section><footer><a href="index.html">Return to the home page</a></footer></article><div class="demo-box mt-4"><h3 class="h5">What this demonstrates</h3><p class="mb-0">The <code>article</code>, <code>header</code>, <code>section</code>, <code>footer</code>, headings, paragraph, list and link elements give the page a meaningful structure. The page also includes a language attribute and viewport metadata.</p></div></div></section>
+</main>
+<footer class="site-footer"><div class="container"><div class="row g-4">
+<div class="col-lg-6"><h2 class="footer-name">Sudhan Chapagain Chhetri</h2><p>Portfolio of a full stack development student. It explains the core technologies of web development with examples and live demonstrations.</p>
+<div class="socials"><a href="https://www.facebook.com/" aria-label="Facebook"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 3h-2a4 4 0 0 0-4 4v3H6v4h3v7h4v-7h3l1-4h-4V7h4V3z"/></svg></a><a href="https://www.instagram.com/" aria-label="Instagram"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17 7h.01"/></svg></a><a href="https://github.com/" aria-label="GitHub"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 19c-4 1-4-2-6-2m12 5v-4c0-1-.3-2-1-2 3-.4 6-1.500 6-6a5 5 0 0 0-1.3-3.500 4 4 0 0 0-.1-3.500s-1-.3-3.600 1.4a12 12 0 0 0-6 0C6.400 2.700 5.400 3 5.400 3a4 4 0 0 0-.1 3.500A5 5 0 0 0 4 10c0 4.500 3 5.600 6 6-.7.6-1 1.300-1 2.500V22"/></svg></a></div></div>
+<div class="col-sm-5 col-lg-3"><h3>Quick links</h3><ul><li><a href="index.html">Home</a></li><li><a href="fullstack.html">Full Stack Development</a></li><li><a href="html.html">HTML</a></li><li><a href="css.html">CSS</a></li><li><a href="bootstrap.html">Bootstrap</a></li><li><a href="javascript.html">JavaScript</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+<div class="col-sm-7 col-lg-3"><h3>Get in touch</h3><ul><li><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg> <a href="mailto:sudhanchapagain0@gmail.com">sudhanchapagain0@gmail.com</a></li><li><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s7-6 7-12a7 7 0 0 0-14 0c0 6 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg> Bharatpur-26, Chitwan</li></ul></div></div>
+<p class="copyright">© 2026 Sudhan Chapagain Chhetri. All rights reserved.</p></div><a class="to-top" href="#top" aria-label="Back to top">↑</a></footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
